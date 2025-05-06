@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+</head>
+
+<body>
+    <form method="get">
+        <input type="text" name="name" placeholder="Nom">
+        <br>
+        <input type="checkbox" name="subscribe" id="subscribe" checked>
+        <br>
+        <input type="number">
+        <br>
+        <input type="password" name="mot de passe">
+        <br>
+        <input type="email" id="email">
+        <br>
+
+        <label for="country">selectionnez votre pays</label>
+        <select id="country" name="country">
+            <option value="france">France</option>
+            <option value="belgique">Belgique</option>
+            <option value="suisse">Suisse</option>
+        </select>
+        <br>
+        <textarea name="" id=""></textarea>
+        <br>
+        <label for="phone">numero de telephone</label>
+        <input type="tel" id="phone" name="phone" pattern="[0-9]{3}-[0-9]{3}-[0-9]{4} required">
+        <br>
+
+
+        <!-- Champ de couleur -->
+        <label for="favcolor">Couleur préférée :</label>
+        <input type="color" id="favcolor" name="favcolor" />
+        <br />
+
+        <!-- Champ de plage (range) -->
+        <label for="volume">Volume :</label>
+        <input type="range" id="volume" name="volume" min="0" max="100" />
+        <br />
+
+        <!-- Champ de date -->
+        <label for="birthdate">Date de naissance :</label>
+        <input type="date" id="birthdate" name="birthdate" />
+        <br />
+
+        <!-- Boutons radio pour le genre -->
+        <label>Genre :</label>
+        <input type="radio" id="homme" name="genre" value="homme" />
+        <label for="homme">Homme</label>
+
+        <input type="radio" id="femme" name="genre" value="femme" />
+        <label for="femme">Femme</label>
+
+        <input type="radio" id="autre" name="genre" value="autre" />
+        <label for="autre">Autre</label>
+        <br />
+        <!-- input de type file -->
+        <label for="file-upload">telecharger le fichier:</label>
+        <input type="file" id="file-upload" name="file-upload">
+        <br>
+
+        <input type="submit" value="Send" />
+
+
+
+
+
+
+
+
+    </form>
+</body>
+
+</html>
